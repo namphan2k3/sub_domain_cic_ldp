@@ -1,0 +1,484 @@
+{
+  "vi": {
+    "nav": {
+      "items": [
+        {
+          "id": "adv",
+          "label": "Lợi thế",
+          "href": "#loi-the"
+        },
+        {
+          "id": "trial",
+          "label": "Dùng thử",
+          "href": "#dung-thu"
+        },
+        {
+          "id": "projects",
+          "label": "Dự án",
+          "href": "#du-an"
+        },
+        {
+          "id": "contact",
+          "label": "Liên hệ",
+          "href": "#lien-he"
+        }
+      ],
+      "cta": "DÙNG THỬ"
+    },
+    "hero": {
+      "title": "ALLPLAN ENGINEERING",
+      "subtitle": "Giải pháp BIM cho các kỹ sư kết cấu",
+      "description": "Các dự án xây dựng càng ngày càng trở nên phức tạp và yêu cầu cao về tiến độ cũng như độ chính xác. Để đáp ứng những yêu cầu trên các kỹ sư cũng cần phải sử dụng những công cụ mạnh mẽ và hiệu quả hơn. Công cụ đó phải có thể làm việc được trên cả môi trường 2D và 3D, giao tiếp tốt với các phần mềm khác và đưa ra chất lượng tốt nhất. ALLPLAN là một trong số ít giải pháp lý tưởng có thể thực hiện được những yêu cầu sau",
+      "highlights": [
+        "Giải pháp BIM và CAD trên cùng 1 nền tảng",
+        "Mô hình, môi trường bản vẽ và chi tiết thép trong cùng 1 giải pháp phần mềm",
+        "Nền tảng Open BIM giúp cho việc phối hợp các bộ môn thuận tiện hơn",
+        "Lập mô hình cho các kết cấu có hình dạng phức tạp một cách nhanh chóng và chính xác",
+        "Triển khai nhanh chi tiết thép 3D, bản vẽ shop và khối lượng"
+      ],
+      "cta": "DÙNG THỬ",
+      "secondaryCta": "Xem lợi thế nổi bật",
+      "badge": "Đối tác phân phối độc quyền ALLPLAN tại Việt Nam"
+    },
+    "advantages": {
+      "title": "LỢI THẾ TỪ ALLPLAN",
+      "items": [
+        {
+          "id": "adv-bim",
+          "title": "Thiết kế hỗ trợ BIM",
+          "description": "Phần mềm Allplan cho phép bạn xây dựng mô hình 3D trước khi đưa vào thực tế, điều này giúp chỉ ra những lỗi sai và xung đột trong giai đoạn thiết kế để tránh những trì hoãn khi thi công.",
+          "icon": "/images/adv-3.png"
+        },
+        {
+          "id": "adv-freeform",
+          "title": "Thiết kế tự do và liền mạch",
+          "description": "Với lõi mô hình hóa Parasolid từ Siemens được tích hợp vào Allplan, giúp người dùng dựng các mô hình 3D dễ dàng hơn. Allplan hỗ trợ toàn bộ quá trình thiết kế trong một hệ thống duy nhất - từ bản thảo ban đầu cho đến bản vẽ gia cố và bố trí chung cuối cùng.",
+          "icon": "/images/adv-2.png"
+        },
+        {
+          "id": "adv-precision",
+          "title": "Bản vẽ thiết kế có độ chuẩn xác cao",
+          "description": "Các bản vẽ 2D/3D luôn được cập nhật nhanh. Ngoài ra, các công cụ thiết kế và layout mạnh mẽ cung cấp độ chính xác tối ưu khi thiết kế bản vẽ kiến trúc.",
+          "icon": "/images/adv-4.png"
+        },
+        {
+          "id": "adv-qto",
+          "title": "Bóc tách khối lượng chuẩn xác",
+          "description": "Với độ tin cậy tối đa cho việc bóc tách khối lượng, thống kê, tính toán trong mô hình 3D.",
+          "icon": "/images/adv-1.png"
+        },
+        {
+          "id": "adv-exchange",
+          "title": "Dễ dàng trao đổi thông tin",
+          "description": "Dễ dàng trao đổi dữ liệu với các đối tác, phần mềm hỗ trợ nhiều định dạng tập tin bao gồm DWG, DXF, DGN, IFC4 và PDF.",
+          "icon": "/images/adv-5.png"
+        },
+        {
+          "id": "adv-teamwork",
+          "title": "Làm việc nhóm hiệu quả",
+          "description": "Với Allplan, bạn có thể cùng làm việc với nhóm ở nhiều địa điểm khác nhau. Cùng với Bimplus và AllplanShare dựa trên dịch vụ dữ liệu đám mây.",
+          "icon": "/images/adv-6.png"
+        }
+      ]
+    },
+    "technicalBlocks": [
+      {
+        "id": "sec-580",
+        "title": "Nền tảng 3D mạnh mẽ",
+        "bullets": [
+          "Tạo mô hình nhanh chóng từ AutoCAD;",
+          "Giao diện đa màn hình, 2D và 3D xuất hiện cùng lúc giúp cho người dùng thao tác trong môi trường 2D nhưng tạo ra mô hình 3D;",
+          "Tùy chỉnh cao độ các cấu kiện từ đơn giản tới nâng cao giúp cho việc tiết kiệm thời gian cho việc thay đổi thiết kế;",
+          "Quản lý bản vẽ, cấu kiện khoa học giúp tăng tốc độ làm việc, tối ưu hóa mô hình và dung lượng file."
+        ],
+        "paragraphs": [],
+        "mediaType": "youtube",
+        "videoId": "da1GaR4h--M",
+        "image": "/images/yt-3d-platform.jpg",
+        "imageAlt": "Nền tảng 3D mạnh mẽ trên Allplan"
+      },
+      {
+        "id": "sec-948",
+        "title": "Mô hình thép và thống kê thép hiệu quả nhất",
+        "bullets": [
+          "Mô hình thép dễ dàng",
+          "Thống kê tự động, nhanh chóng và chuẩn xác",
+          "Hỗ trợ tự động nối thép, rải thép theo chuẩn Việt Nam"
+        ],
+        "paragraphs": [],
+        "mediaType": "youtube",
+        "videoId": "vZGcLJ0CjRc",
+        "image": "/images/yt-rebar-vn.jpg",
+        "imageAlt": "Mô hình và thống kê thép chuẩn Việt Nam trên Allplan"
+      },
+      {
+        "id": "sec-976",
+        "title": "TỰ ĐỘNG TẠO, RẢI THÉP, THỐNG KÊ CHO DẦM",
+        "bullets": [
+          "Thao tác quen thuộc, không mất thời gian tìm hiểu và học phần mềm",
+          "Thực hiện trên từng khối một cách nhanh chóng",
+          "Trình bày theo tiêu chuẩn Việt Nam"
+        ],
+        "paragraphs": [],
+        "mediaType": "youtube",
+        "videoId": "s0qppxOn5-I",
+        "image": "/images/yt-beam-auto.jpg",
+        "imageAlt": "Tự động tạo, rải thép và thống kê dầm"
+      },
+      {
+        "id": "sec-958",
+        "title": "Xem trước các tệp nhập trực tiếp từ Revit",
+        "bullets": [],
+        "paragraphs": [
+          "Lần đầu tiên các tệp Revit có thể được nhập trực tiếp trong phạm vi chế độ xem trước về mặt kỹ thuật. Điều này có nghĩa là các mô hình Revit có thể được nhập vào Allplan và sử dụng mà không cần chuyển đổi chúng sang định dạng IFC trước. Trong quá trình nhập, các đối tượng Allplan nguyên bản như tường, cột, trần nhà, dầm, cửa sổ, cửa ra vào và mái nhà được tạo ra.",
+          "Khi nhập tệp DWG / DXF, hiện có thể chuyển đổi tọa độ UTM ở chế độ chuyên gia, bao gồm việc lựa chọn trực tiếp tệp NTv2."
+        ],
+        "mediaType": "image",
+        "videoId": null,
+        "image": "/images/revit-import.gif",
+        "imageAlt": "Nhập trực tiếp tệp Revit vào Allplan"
+      },
+      {
+        "id": "sec-963",
+        "title": "Tương tác giữa Allplan và Allplan Bimplus",
+        "bullets": [],
+        "paragraphs": [
+          "Để tối ưu hóa sự tương tác giữa Allplan và Allplan Bimplus, bây giờ bạn có thể khởi động BIM Explorer trực tiếp từ Allplan mà không cần bất kỳ bước trung gian nào. Điều này giúp bạn có thể xem mô hình của chính mình cùng với các mô hình từ các ngành khác (ví dụ: MEP) và đặt chúng trong bối cảnh tổng thể. Ngoài ra, hiện đã hỗ trợ tải xuống phần gia cố từ Allplan Bimplus để thêm chi tiết trong Allplan."
+        ],
+        "mediaType": "image",
+        "videoId": null,
+        "image": "/images/bimplus-explorer.jpg",
+        "imageAlt": "Tương tác giữa Allplan và Allplan Bimplus"
+      }
+    ],
+    "trial": {
+      "title": "DÙNG THỬ ALLPLAN",
+      "intro": "Kỹ sư có thể dựng mô hình nhanh chóng, trình bày chi tiết gia cố bê tông hiệu quả và tạo ra bản vẽ chất lượng cao với cùng một phần mềm.",
+      "bullets": [
+        "Tạo bản vẽ và dựng mô hình hiệu quả và chính xác",
+        "Trực quan chuyên nghiệp và tài liệu mới nhất",
+        "Bóc tách khối lượng chính xác giúp giảm thiểu chi phí"
+      ],
+      "note": "Thử nghiệm phiên bản đầy đủ của Allplan 2021 trong 30 ngày hoàn toàn miễn phí. Hãy tải xuống ngay phần mềm và tận tay trải nghiệm.",
+      "cta": "DÙNG THỬ"
+    },
+    "projects": {
+      "title": "CÁC DỰ ÁN THỰC HIỆN BỞI ALLPLAN",
+      "items": [
+        {
+          "id": "p1",
+          "title": "Four-track extension between Olten & Aarau, Switzerland",
+          "image": "/images/project-1.jpg"
+        },
+        {
+          "id": "p2",
+          "title": "Hotel Complex Costabella",
+          "image": "/images/project-2.jpg"
+        },
+        {
+          "id": "p3",
+          "title": "Hydroelectric power plant, Nepal",
+          "image": "/images/project-3.jpg"
+        },
+        {
+          "id": "p4",
+          "title": "Pumping station Katwijk, Netherlands",
+          "image": "/images/project-4.jpg"
+        },
+        {
+          "id": "p5",
+          "title": "Sava Bridge, Serbia",
+          "image": "/images/project-5.jpg"
+        },
+        {
+          "id": "p6",
+          "title": "Steel plant in Jizan, Saudi Arabia",
+          "image": "/images/project-6.jpg"
+        },
+        {
+          "id": "p7",
+          "title": "The Tamina Bridge in the canton of St. Gallen",
+          "image": "/images/project-7.jpg"
+        },
+        {
+          "id": "p8",
+          "title": "Three centuries of bridge over the Firth of Forth",
+          "image": "/images/project-8.jpg"
+        }
+      ]
+    },
+    "training": {
+      "title": "ĐÀO TẠO TRỰC TUYẾN",
+      "items": [
+        {
+          "id": "t1",
+          "title": "SỰ KIỆN CHUYÊN MÔN",
+          "href": "https://allplan.asia/vi/su-kien/"
+        },
+        {
+          "id": "t2",
+          "title": "HỘI THẢO TRỰC TUYẾN",
+          "href": "https://allplan.asia/vi/webinar-series-vn/"
+        },
+        {
+          "id": "t3",
+          "title": "ALLPLAN COMMUNITY",
+          "href": "https://www.facebook.com/groups/allplan.asia"
+        }
+      ]
+    },
+    "contact": {
+      "title": "LIÊN HỆ",
+      "distributorNote": "Đối tác phân phối độc quyền ALLPLAN tại Việt Nam",
+      "formIntro": "Vui lòng để lại thông tin, chúng tôi sẽ gửi bản dùng thử qua email của bạn:",
+      "submitLabel": "ĐĂNG KÝ",
+      "quoteLabel": "Nhận tư vấn & báo giá"
+    },
+    "modal": {
+      "title": "THÔNG TIN ĐĂNG KÝ DÙNG THỬ",
+      "subtitle": "Vui lòng điền đúng thông tin, chúng tôi sẽ liên hệ tư vấn và gửi bản dùng thử qua email của bạn.",
+      "submitLabel": "Gửi"
+    }
+  },
+  "en": {
+    "nav": {
+      "items": [
+        {
+          "id": "adv",
+          "label": "Advantages",
+          "href": "#loi-the"
+        },
+        {
+          "id": "trial",
+          "label": "Free Trial",
+          "href": "#dung-thu"
+        },
+        {
+          "id": "projects",
+          "label": "Projects",
+          "href": "#du-an"
+        },
+        {
+          "id": "contact",
+          "label": "Contact",
+          "href": "#lien-he"
+        }
+      ],
+      "cta": "FREE TRIAL"
+    },
+    "hero": {
+      "title": "ALLPLAN ENGINEERING",
+      "subtitle": "BIM Solution for Structural Engineers",
+      "description": "Construction projects are becoming increasingly complex with higher demands for speed and accuracy. To meet these requirements, engineers need powerful and efficient tools that work smoothly across both 2D and 3D environments, communicate seamlessly with other software, and deliver the highest drawing quality. ALLPLAN is one of the few ideal solutions capable of fulfilling these requirements.",
+      "highlights": [
+        "Unified BIM and CAD solution on a single platform",
+        "Modeling, drawings, and rebar detailing inside one software solution",
+        "Open BIM platform enabling smoother multidisciplinary coordination",
+        "Fast, accurate modeling for structures with complex geometries",
+        "Rapid 3D reinforcement detailing, shop drawings, and quantity takeoffs"
+      ],
+      "cta": "FREE TRIAL",
+      "secondaryCta": "Explore advantages",
+      "badge": "Exclusive ALLPLAN Distributor in Vietnam"
+    },
+    "advantages": {
+      "title": "ALLPLAN ADVANTAGES",
+      "items": [
+        {
+          "id": "adv-bim",
+          "title": "BIM-Assisted Engineering",
+          "description": "Build the 3D model before construction begins to detect errors and clashes during the design phase, avoiding costly on-site delays.",
+          "icon": "/images/adv-3.png"
+        },
+        {
+          "id": "adv-freeform",
+          "title": "Freeform & Seamless Design",
+          "description": "With Siemens' Parasolid modeling kernel integrated into Allplan, users build 3D models more effortlessly. Allplan supports the entire design workflow in a single system — from initial concept through reinforcement detailing and final general arrangement drawings.",
+          "icon": "/images/adv-2.png"
+        },
+        {
+          "id": "adv-precision",
+          "title": "High-Precision Drawings",
+          "description": "2D/3D drawings stay rapidly updated. Powerful design and layout tools deliver optimal accuracy when producing engineering and architectural drawings.",
+          "icon": "/images/adv-4.png"
+        },
+        {
+          "id": "adv-qto",
+          "title": "Accurate Quantity Takeoff",
+          "description": "Maximum reliability for quantity takeoffs, schedules, and calculations directly from the 3D model.",
+          "icon": "/images/adv-1.png"
+        },
+        {
+          "id": "adv-exchange",
+          "title": "Effortless Data Exchange",
+          "description": "Exchange data smoothly with partners thanks to native support for multiple file formats including DWG, DXF, DGN, IFC4, and PDF.",
+          "icon": "/images/adv-5.png"
+        },
+        {
+          "id": "adv-teamwork",
+          "title": "Effective Teamwork",
+          "description": "Work together with teams across multiple locations using cloud-based Bimplus and AllplanShare data services.",
+          "icon": "/images/adv-6.png"
+        }
+      ]
+    },
+    "technicalBlocks": [
+      {
+        "id": "sec-580",
+        "title": "Powerful 3D Platform",
+        "bullets": [
+          "Create models quickly from AutoCAD;",
+          "Multi-window interface displaying 2D and 3D simultaneously so you can draft in 2D while building a real 3D model;",
+          "Adjust component elevations from simple to advanced, saving time during design revisions;",
+          "Structured drawing and element management accelerates workflows while optimizing model performance and file size."
+        ],
+        "paragraphs": [],
+        "mediaType": "youtube",
+        "videoId": "da1GaR4h--M",
+        "image": "/images/yt-3d-platform.jpg",
+        "imageAlt": "Allplan powerful 3D platform"
+      },
+      {
+        "id": "sec-948",
+        "title": "Most Efficient Rebar Modeling & Scheduling",
+        "bullets": [
+          "Intuitive 3D reinforcement modeling",
+          "Fast, automated, and accurate bar bending schedules",
+          "Automated rebar lapping and detailing complying with Vietnamese standards"
+        ],
+        "paragraphs": [],
+        "mediaType": "youtube",
+        "videoId": "vZGcLJ0CjRc",
+        "image": "/images/yt-rebar-vn.jpg",
+        "imageAlt": "Allplan rebar modeling and scheduling"
+      },
+      {
+        "id": "sec-976",
+        "title": "AUTOMATED BEAM REBAR & SCHEDULING",
+        "bullets": [
+          "Familiar workflow with minimal learning curve",
+          "Fast execution block by block",
+          "Formatted according to Vietnamese engineering standards"
+        ],
+        "paragraphs": [],
+        "mediaType": "youtube",
+        "videoId": "s0qppxOn5-I",
+        "image": "/images/yt-beam-auto.jpg",
+        "imageAlt": "Automated beam rebar generation and scheduling"
+      },
+      {
+        "id": "sec-958",
+        "title": "Direct Revit Import Preview",
+        "bullets": [],
+        "paragraphs": [
+          "For the first time, Revit files can be imported directly within the technical preview scope. This means Revit models can be brought into Allplan and used without converting them to IFC format first. During import, native Allplan elements such as walls, columns, ceilings, beams, windows, doors, and roofs are created automatically.",
+          "When importing DWG/DXF files, UTM coordinate transformation is available in expert mode, including direct NTv2 grid file selection."
+        ],
+        "mediaType": "image",
+        "videoId": null,
+        "image": "/images/revit-import.gif",
+        "imageAlt": "Direct Revit import into Allplan"
+      },
+      {
+        "id": "sec-963",
+        "title": "Allplan & Allplan Bimplus Interoperability",
+        "bullets": [],
+        "paragraphs": [
+          "To optimize interaction between Allplan and Allplan Bimplus, you can now launch BIM Explorer directly from Allplan with zero intermediate steps. This lets you review your own model alongside models from other disciplines (such as MEP) in full project context. Downloading reinforcement data from Allplan Bimplus for further detailing inside Allplan is also supported."
+        ],
+        "mediaType": "image",
+        "videoId": null,
+        "image": "/images/bimplus-explorer.jpg",
+        "imageAlt": "Allplan and Allplan Bimplus integration"
+      }
+    ],
+    "trial": {
+      "title": "TRY ALLPLAN FREE",
+      "intro": "Model structures rapidly, detail concrete reinforcement efficiently, and deliver crisp construction drawings in one unified tool.",
+      "bullets": [
+        "Efficient, accurate 3D modeling and drafting",
+        "Professional visualization and up-to-date documentation",
+        "Reliable quantity takeoff to minimize project costs"
+      ],
+      "note": "Experience the full version of Allplan free for 30 days. Register now to receive download instructions.",
+      "cta": "GET TRIAL"
+    },
+    "projects": {
+      "title": "PROJECTS BUILT WITH ALLPLAN",
+      "items": [
+        {
+          "id": "p1",
+          "title": "Four-track extension between Olten & Aarau, Switzerland",
+          "image": "/images/project-1.jpg"
+        },
+        {
+          "id": "p2",
+          "title": "Hotel Complex Costabella",
+          "image": "/images/project-2.jpg"
+        },
+        {
+          "id": "p3",
+          "title": "Hydroelectric power plant, Nepal",
+          "image": "/images/project-3.jpg"
+        },
+        {
+          "id": "p4",
+          "title": "Pumping station Katwijk, Netherlands",
+          "image": "/images/project-4.jpg"
+        },
+        {
+          "id": "p5",
+          "title": "Sava Bridge, Serbia",
+          "image": "/images/project-5.jpg"
+        },
+        {
+          "id": "p6",
+          "title": "Steel plant in Jizan, Saudi Arabia",
+          "image": "/images/project-6.jpg"
+        },
+        {
+          "id": "p7",
+          "title": "The Tamina Bridge in the canton of St. Gallen",
+          "image": "/images/project-7.jpg"
+        },
+        {
+          "id": "p8",
+          "title": "Three centuries of bridge over the Firth of Forth",
+          "image": "/images/project-8.jpg"
+        }
+      ]
+    },
+    "training": {
+      "title": "ONLINE TRAINING",
+      "items": [
+        {
+          "id": "t1",
+          "title": "SPECIALIST EVENTS",
+          "href": "https://allplan.asia/vi/su-kien/"
+        },
+        {
+          "id": "t2",
+          "title": "WEBINAR SERIES",
+          "href": "https://allplan.asia/vi/webinar-series-vn/"
+        },
+        {
+          "id": "t3",
+          "title": "ALLPLAN COMMUNITY",
+          "href": "https://www.facebook.com/groups/allplan.asia"
+        }
+      ]
+    },
+    "contact": {
+      "title": "CONTACT US",
+      "distributorNote": "Exclusive ALLPLAN Distributor in Vietnam",
+      "formIntro": "Leave your details below and we will email your free trial link:",
+      "submitLabel": "REGISTER",
+      "quoteLabel": "Request consultation & quote"
+    },
+    "modal": {
+      "title": "FREE TRIAL REGISTRATION",
+      "subtitle": "Please fill in your details and our team will email your trial package and consultation.",
+      "submitLabel": "Submit request"
+    }
+  }
+}

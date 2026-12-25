@@ -1,0 +1,524 @@
+{
+  "vi": {
+    "nav": {
+      "items": [
+        {
+          "id": "challenges",
+          "label": "Thực trạng",
+          "href": "#thuc-trang"
+        },
+        {
+          "id": "services",
+          "label": "Dịch vụ",
+          "href": "#dich-vu"
+        },
+        {
+          "id": "cooperation",
+          "label": "Hợp tác",
+          "href": "#hop-tac"
+        },
+        {
+          "id": "training",
+          "label": "Đào tạo",
+          "href": "#dao-tao"
+        },
+        {
+          "id": "clients",
+          "label": "Khách hàng",
+          "href": "#khach-hang"
+        }
+      ],
+      "cta": "NHẬN TƯ VẤN"
+    },
+    "hero": {
+      "title": "DỊCH VỤ BIM",
+      "paragraphs": [
+        "Áp dụng BIM đã trở thành xu hướng không thể thiếu trong ngành xây dựng trên thế giới cũng như tại Việt Nam. Tuy nhiên, việc triển khai áp dụng BIM tại doanh nghiệp rất tốn kém và tiềm ẩn nhiều rủi ro về tài chính cũng như tiến độ dự án, vì vậy các doanh nghiệp đang chuyển hướng sang thuê dịch vụ BIM của các công ty BIM chuyên nghiệp.",
+        "Nắm bắt được thực tế trên, Công ty CP Công Nghệ và Tư vấn CIC triển khai cung cấp các **Dịch vụ Tư vấn BIM** cho các doanh nghiệp dựa trên dự án và yêu cầu thực tế của doanh nghiệp, giúp doanh nghiệp nhận được hiệu quả tức thì trong việc áp dụng BIM, đồng thời chuyển giao công nghệ cho các nhân viên tiếp nhận một cách hiệu quả, từ đó giảm thiểu rủi ro chi phí của doanh nghiệp mà vẫn mang lại hiệu quả như mong muốn."
+      ],
+      "cta": "NHẬN TƯ VẤN",
+      "secondaryCta": "Khám phá dịch vụ"
+    },
+    "challenges": {
+      "title": "THỰC TRẠNG ỨNG DỤNG BIM CỦA DOANH NGHIỆP",
+      "items": [
+        {
+          "id": "ch-2",
+          "title": "Thiếu chuyên môn",
+          "description": "Khái niệm BIM còn khá mới mẻ so với nhiều người và doanh nghiệp nên họ sẽ gặp nhiều vướng mắc khi triển khai BIM. Thách thức khó khăn nhất là thiếu năng lực, những nhân sự trong ngành xây dựng thiếu các kiến thức chuyên môn và kỹ năng để ứng dụng nền tảng mới này như lỗi phần mềm hoặc các phương thức lập mô hình không chính xác do thiếu kinh nghiệm trong việc sử dụng mô hình 3D.",
+          "icon": "/images/challenge-skill.png"
+        },
+        {
+          "id": "ch-1",
+          "title": "Ngại thay đổi",
+          "description": "Trong ngành xây dựng, nơi các nhà quản lý dự án dành phần lớn thời gian ngoài công trường và làm việc theo cách riêng. Tuy nhiên trong trường hợp áp dụng BIM, những người quản lý dự án cần phải tuân theo các hướng dẫn và quy trình nghiêm ngặt. Đây cũng là một trong những thách thức đối với các công ty mới dùng BIM tại Việt Nam.",
+          "icon": "/images/challenge-change.png"
+        },
+        {
+          "id": "ch-4",
+          "title": "Quản lý thông tin",
+          "description": "Công ty phải đảm bảo rằng các nhà cung cấp và nhà thầu phụ cũng phải nắm được công nghệ này và tuân thủ đúng nguyên tắc thực hiện BIM. Sự tham gia của các bên như nhà cung cấp và nhà thầu phụ sẽ dẫn đến việc phải quản lý nhiều thông tin hơn. Do vậy, các đơn vị cần sáng suốt lựa chọn những đối tác giàu kinh nghiệm để hỗ trợ về trình độ, kiến thức, kinh nghiệm và nguồn lực.",
+          "icon": "/images/challenge-data.png"
+        },
+        {
+          "id": "ch-3",
+          "title": "Chi phí phát sinh",
+          "description": "Chi phí phần mềm BIM và sự không tương thích với các phần mềm khác cũng là rào cản mà các công ty cần phải lường trước khi chọn BIM. Ngoài ra, các công ty đang triển khai BIM cần phải thay đổi quy trình làm việc. Để thực hiện những sự thay đổi cần thiết này, chi phí sẽ phát sinh khiến các công ty băn khoăn nhiều hơn về chi phí sau khi thực hiện BIM.",
+          "icon": "/images/challenge-cost.png"
+        }
+      ]
+    },
+    "services": {
+      "title": "DỊCH VỤ BIM CỦA CIC",
+      "items": [
+        {
+          "id": "svc-modeling",
+          "title": "Dựng mô hình BIM",
+          "bullets": [
+            "Tạo lập mô hình 3D công trình các bộ môn (kiến trúc, kết cấu, cơ điện) theo nhiều mức độ chi tiết LOD theo yêu cầu",
+            "Kiểm tra tiêu chuẩn mô hình, lỗi thiết kế, phối hợp bộ môn phát hiện và lập báo cáo xung đột",
+            "Lập bản vẽ thiết kế cơ sở, thiết kế kĩ thuật, thi công từ mô hình theo tiêu chuẩn doanh nghiệp",
+            "Hỗ trợ thiết lập Templates mẫu và thư viện 3D cho doanh nghiệp giúp thực hiện dự án nhanh chóng"
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/service-modeling.jpg",
+          "imageAlt": "Dựng mô hình BIM 3D"
+        },
+        {
+          "id": "svc-qto",
+          "title": "Bóc tách khối lượng và dự toán trên nền BIM",
+          "bullets": [
+            "Bóc tách khối lượng nhanh chóng bằng bộ phần mềm Cubicost",
+            "Xuất báo cáo với đầy đủ diễn giải chi tiết theo mẫu yêu cầu của doanh nghiệp",
+            "Hỗ trợ kiểm tra và bảo vệ khối lượng ngay trên mô hình",
+            "Thiết lập cơ sở dữ liệu cấu kiện, công tác, vật tư, nhân công, máy móc, giá và các hệ số liên quan cho doanh nghiệp giúp dự toán tự động hoá trên phần mềm",
+            "Đào tạo chuyển giao công nghệ và phần mềm tự động hoá giúp doanh nghiệp tiết kiệm thời gian tăng hiệu quả dự án"
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/service-qto.jpg",
+          "imageAlt": "Bóc tách khối lượng và dự toán trên nền BIM"
+        },
+        {
+          "id": "svc-4d",
+          "title": "Mô phỏng tiến độ thi công",
+          "bullets": [
+            "Diễn hoạ biện pháp thi công và bố trí công trường với mức độ chi tiết theo yêu cầu",
+            "Mô phỏng tiến độ thi công theo tiến độ cung cấp hỗ trợ doanh nghiệp đấu thầu"
+          ],
+          "mediaType": "youtube",
+          "videoId": "vjv3Tf9LAVw",
+          "image": "/images/yt-4d-sim.jpg",
+          "imageAlt": "Mô phỏng tiến độ thi công 4D"
+        }
+      ],
+      "cta": "ĐĂNG KÝ"
+    },
+    "cooperation": {
+      "title": "HÌNH THỨC HỢP TÁC",
+      "subtitle": "THỬ NGHIỆM MIỄN PHÍ",
+      "steps": [
+        {
+          "step": "Bước 1",
+          "title": "Thiết lập hệ thống phối hợp BIM trong môi trường chung"
+        },
+        {
+          "step": "Bước 2",
+          "title": "Thiết lập tài khoản Digicost để xây dựng hệ thống 5D Database"
+        },
+        {
+          "step": "Bước 3",
+          "title": "Đánh giá mô hình và hỗ trợ triển khai gán code vào dự án thực tế"
+        },
+        {
+          "step": "Bước 4",
+          "title": "Chạy test quy trình và xuất báo cáo theo BOQ được cung cấp"
+        },
+        {
+          "step": "Bước 5",
+          "title": "Đánh giá kết quả"
+        }
+      ]
+    },
+    "training": {
+      "title": "DỊCH VỤ ĐÀO TẠO BIM 5D",
+      "intro": "Nếu cần một phương án dài hạn bằng việc trang bị kiến thức và kỹ năng về BIM cho nhân sự, quý khách có thể sử dụng Dịch vụ đào tạo giải pháp BIM 5D cho việc bóc tách khối lượng và tự động hoá dự toán trên nền tảng BIM:",
+      "bullets": [
+        "Đội ngũ chuyên gia đào tạo chuyên sâu, giàu kinh nghiệm về nền tảng BIM nói chung và giải pháp BIM 5D nói riêng",
+        "Song hành đào tạo cùng triển khai trên dự án thực tế, đem lại khả năng ứng dụng cao nhất",
+        "So sánh, đối chiếu với khối lượng bóc tay",
+        "Hỗ trợ liên tục sau đào tạo"
+      ],
+      "contactPrompt": "Liên hệ:",
+      "ctaBanner": "Tối ưu chi phí, tăng tốc tiến độ dự án với BIM. Đăng ký tư vấn ngay hôm nay!",
+      "cta": "ĐĂNG KÝ TƯ VẤN"
+    },
+    "projects": {
+      "title": "CÁC DỰ ÁN ĐÃ THỰC HIỆN",
+      "items": [
+        {
+          "id": "p1",
+          "title": "Ecoba An Hưng",
+          "scopeEn": "3D Modeling | Quantity take off",
+          "scopeVi": "Dựng hình 3D | kiểm soát khối lượng",
+          "image": "/images/project-1.jpg"
+        },
+        {
+          "id": "p2",
+          "title": "Đại học Cần Thơ",
+          "scopeEn": "3D Modeling | Combine & clash",
+          "scopeVi": "Dựng hình 3D | Kiểm soát khối lượng",
+          "image": "/images/project-2.jpg"
+        },
+        {
+          "id": "p3",
+          "title": "Tòa nhà văn phòng UDIC",
+          "scopeEn": "3D Modeling | Quantity take off",
+          "scopeVi": "Dựng hình 3D | kiểm soát khối lượng",
+          "image": "/images/project-3.jpg"
+        },
+        {
+          "id": "p4",
+          "title": "Tòa nhà dân cư UDIC",
+          "scopeEn": "3D Modeling | Quantity take off",
+          "scopeVi": "Dựng hình 3D | kiểm soát khối lượng",
+          "image": "/images/project-4.jpg"
+        },
+        {
+          "id": "p5",
+          "title": "Nhà xưởng tại Bình Dương",
+          "scopeEn": "3D Model | 4D Schedule | 5D Cost | 6D Cobie Data",
+          "scopeVi": "Dựng mô hình 3D | Diễn hoạ biện pháp thi công | Quản lý chi phí và nhập thông tin vận hành",
+          "image": "/images/project-5.jpg"
+        },
+        {
+          "id": "p6",
+          "title": "Chung cư Phúc Đạt",
+          "scopeEn": "3D Modelling | Quantity take off",
+          "scopeVi": "Dựng hình 3D | kiểm soát khối lượng",
+          "image": "/images/project-6.jpg"
+        },
+        {
+          "id": "p7",
+          "title": "Bệnh viện Gia Định",
+          "scopeEn": "3D Modeling | Combine & clash",
+          "scopeVi": "Dựng mô hình 3D | Combine | Phối hợp va chạm | Xuất bản vẽ",
+          "image": "/images/project-7.jpg"
+        }
+      ]
+    },
+    "clients": {
+      "title": "KHÁCH HÀNG CỦA CHÚNG TÔI",
+      "items": [
+        {
+          "id": "c1",
+          "name": "Khách hàng BIM 1",
+          "image": "/images/client-1.png"
+        },
+        {
+          "id": "c2",
+          "name": "Khách hàng BIM 2",
+          "image": "/images/client-2.png"
+        },
+        {
+          "id": "c3",
+          "name": "Khách hàng BIM 3",
+          "image": "/images/client-3.png"
+        },
+        {
+          "id": "c4",
+          "name": "Khách hàng BIM 4",
+          "image": "/images/client-4.png"
+        },
+        {
+          "id": "c5",
+          "name": "Khách hàng BIM 5",
+          "image": "/images/client-5.png"
+        },
+        {
+          "id": "c6",
+          "name": "Khách hàng BIM 6",
+          "image": "/images/client-6.png"
+        },
+        {
+          "id": "c7",
+          "name": "Khách hàng BIM 7",
+          "image": "/images/client-7.png"
+        }
+      ]
+    },
+    "contact": {
+      "title": "LIÊN HỆ",
+      "formIntro": "Vui lòng để lại thông tin, chúng tôi sẽ liên hệ quý khách trong thời gian sớm nhất:",
+      "submitLabel": "ĐĂNG KÝ",
+      "quoteLabel": "Nhận tư vấn dịch vụ BIM"
+    },
+    "modal": {
+      "title": "Nhận tư vấn dịch vụ BIM",
+      "subtitle": "Vui lòng điền các thông tin dưới đây!\nChúng tôi sẽ liên hệ tư vấn sớm nhất cho dự án của quý khách!",
+      "submitLabel": "Gửi"
+    }
+  },
+  "en": {
+    "nav": {
+      "items": [
+        {
+          "id": "challenges",
+          "label": "Challenges",
+          "href": "#thuc-trang"
+        },
+        {
+          "id": "services",
+          "label": "Services",
+          "href": "#dich-vu"
+        },
+        {
+          "id": "cooperation",
+          "label": "Cooperation",
+          "href": "#hop-tac"
+        },
+        {
+          "id": "training",
+          "label": "Training",
+          "href": "#dao-tao"
+        },
+        {
+          "id": "clients",
+          "label": "Clients",
+          "href": "#khach-hang"
+        }
+      ],
+      "cta": "GET CONSULTATION"
+    },
+    "hero": {
+      "title": "BIM CONSULTING",
+      "paragraphs": [
+        "BIM adoption has become essential in construction worldwide and in Vietnam. However, building an in-house BIM capability from scratch can be costly and risky for schedules and budgets.",
+        "CIC delivers project-based **BIM Consulting** services that provide immediate results alongside structured technology transfer — minimizing investment risk while maximizing value."
+      ],
+      "cta": "GET CONSULTATION",
+      "secondaryCta": "Explore services"
+    },
+    "challenges": {
+      "title": "ENTERPRISE BIM ADOPTION CHALLENGES",
+      "items": [
+        {
+          "id": "ch-2",
+          "title": "Lack of Expertise",
+          "description": "Shortage of skilled BIM professionals often leads to modeling errors and inaccurate 3D deliverables.",
+          "icon": "/images/challenge-skill.png"
+        },
+        {
+          "id": "ch-1",
+          "title": "Resistance to Change",
+          "description": "Project managers accustomed to traditional field workflows must adapt to strict BIM guidelines and coordinated digital processes.",
+          "icon": "/images/challenge-change.png"
+        },
+        {
+          "id": "ch-4",
+          "title": "Information Management",
+          "description": "Coordinating suppliers and subcontractors under shared BIM standards requires an experienced consulting partner.",
+          "icon": "/images/challenge-data.png"
+        },
+        {
+          "id": "ch-3",
+          "title": "Unplanned Costs",
+          "description": "Software licensing, interoperability gaps, and workflow transitions create hidden costs if not planned carefully.",
+          "icon": "/images/challenge-cost.png"
+        }
+      ]
+    },
+    "services": {
+      "title": "CIC BIM SERVICES",
+      "items": [
+        {
+          "id": "svc-modeling",
+          "title": "BIM Modeling",
+          "bullets": [
+            "3D multidisciplinary modeling (Architecture, Structure, MEP) at required LOD levels",
+            "Model standard checks, design review, clash detection, and coordination reporting",
+            "Basic, technical, and construction drawing extraction aligned with company standards",
+            "Custom templates and 3D libraries for faster project delivery"
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/service-modeling.jpg",
+          "imageAlt": "3D BIM Modeling Service"
+        },
+        {
+          "id": "svc-qto",
+          "title": "BIM-based Quantity Takeoff & Costing",
+          "bullets": [
+            "Fast quantity takeoff powered by the Cubicost suite",
+            "Detailed breakdown reports formatted to client specifications",
+            "Visual quantity verification and defense directly inside the model",
+            "Structured 5D database setup (elements, labor, materials, equipment) for automated estimating",
+            "Technology transfer and automation training to boost team speed"
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/service-qto.jpg",
+          "imageAlt": "BIM 5D Quantity Takeoff"
+        },
+        {
+          "id": "svc-4d",
+          "title": "4D Construction Simulation",
+          "bullets": [
+            "Site logistics and construction methodology visualization at requested detail",
+            "Schedule-linked 4D simulation supporting competitive bidding"
+          ],
+          "mediaType": "youtube",
+          "videoId": "vjv3Tf9LAVw",
+          "image": "/images/yt-4d-sim.jpg",
+          "imageAlt": "4D Construction Schedule Simulation"
+        }
+      ],
+      "cta": "REGISTER"
+    },
+    "cooperation": {
+      "title": "COOPERATION MODEL",
+      "subtitle": "FREE PILOT TRIAL",
+      "steps": [
+        {
+          "step": "Step 1",
+          "title": "Set up a shared Common Data Environment (CDE) for BIM coordination"
+        },
+        {
+          "step": "Step 2",
+          "title": "Configure Digicost account to build the 5D Database"
+        },
+        {
+          "step": "Step 3",
+          "title": "Audit models and support real-project cost coding"
+        },
+        {
+          "step": "Step 4",
+          "title": "Run workflow tests and export reports against your BOQ"
+        },
+        {
+          "step": "Step 5",
+          "title": "Evaluate results together"
+        }
+      ]
+    },
+    "training": {
+      "title": "BIM 5D TRAINING SERVICES",
+      "intro": "For a long-term internal capability, equip your engineering staff with CIC's specialized BIM 5D takeoff and automated estimating training:",
+      "bullets": [
+        "Deeply experienced BIM and BIM 5D specialists",
+        "Hands-on training aligned with live company projects",
+        "Direct comparison against traditional manual takeoffs",
+        "Continuous post-training technical support"
+      ],
+      "contactPrompt": "Contact:",
+      "ctaBanner": "Optimize costs and accelerate project schedules with BIM. Book a consultation today!",
+      "cta": "REQUEST CONSULTATION"
+    },
+    "projects": {
+      "title": "COMPLETED PROJECTS",
+      "items": [
+        {
+          "id": "p1",
+          "title": "Ecoba An Hung",
+          "scopeEn": "3D Modeling | Quantity take off",
+          "scopeVi": "3D Modeling | Quantity control",
+          "image": "/images/project-1.jpg"
+        },
+        {
+          "id": "p2",
+          "title": "Can Tho University",
+          "scopeEn": "3D Modeling | Combine & clash",
+          "scopeVi": "3D Modeling | Clash coordination",
+          "image": "/images/project-2.jpg"
+        },
+        {
+          "id": "p3",
+          "title": "UDIC Office Building",
+          "scopeEn": "3D Modeling | Quantity take off",
+          "scopeVi": "3D Modeling | Quantity control",
+          "image": "/images/project-3.jpg"
+        },
+        {
+          "id": "p4",
+          "title": "UDIC Residential Tower",
+          "scopeEn": "3D Modeling | Quantity take off",
+          "scopeVi": "3D Modeling | Quantity control",
+          "image": "/images/project-4.jpg"
+        },
+        {
+          "id": "p5",
+          "title": "Binh Duong Factory",
+          "scopeEn": "3D Model | 4D Schedule | 5D Cost | 6D COBie Data",
+          "scopeVi": "3D / 4D / 5D / 6D Operations",
+          "image": "/images/project-5.jpg"
+        },
+        {
+          "id": "p6",
+          "title": "Phuc Dat Apartment",
+          "scopeEn": "3D Modeling | Quantity take off",
+          "scopeVi": "3D Modeling | Quantity control",
+          "image": "/images/project-6.jpg"
+        },
+        {
+          "id": "p7",
+          "title": "Gia Dinh Hospital",
+          "scopeEn": "3D Modeling | Combine & clash",
+          "scopeVi": "3D Combine | Clash | Drawings",
+          "image": "/images/project-7.jpg"
+        }
+      ]
+    },
+    "clients": {
+      "title": "OUR CLIENTS",
+      "items": [
+        {
+          "id": "c1",
+          "name": "BIM Client 1",
+          "image": "/images/client-1.png"
+        },
+        {
+          "id": "c2",
+          "name": "BIM Client 2",
+          "image": "/images/client-2.png"
+        },
+        {
+          "id": "c3",
+          "name": "BIM Client 3",
+          "image": "/images/client-3.png"
+        },
+        {
+          "id": "c4",
+          "name": "BIM Client 4",
+          "image": "/images/client-4.png"
+        },
+        {
+          "id": "c5",
+          "name": "BIM Client 5",
+          "image": "/images/client-5.png"
+        },
+        {
+          "id": "c6",
+          "name": "BIM Client 6",
+          "image": "/images/client-6.png"
+        },
+        {
+          "id": "c7",
+          "name": "BIM Client 7",
+          "image": "/images/client-7.png"
+        }
+      ]
+    },
+    "contact": {
+      "title": "CONTACT US",
+      "formIntro": "Leave your details and our BIM specialists will reach out shortly:",
+      "submitLabel": "REGISTER",
+      "quoteLabel": "Request BIM consultation"
+    },
+    "modal": {
+      "title": "BIM Service Consultation",
+      "subtitle": "Fill out the form below and our team will contact you promptly about your project.",
+      "submitLabel": "Submit"
+    }
+  }
+}

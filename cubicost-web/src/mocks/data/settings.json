@@ -1,0 +1,34 @@
+{
+  "id": "default",
+  "siteName": "CIC Cubicost",
+  "productName": "Phần mềm BIM 5D Cubicost",
+  "productNameEn": "Cubicost BIM 5D Software",
+  "companyName": "Công ty Cổ phần Công nghệ và Tư vấn CIC",
+  "companyNameEn": "CIC Technology and Consultancy JSC",
+  "slogan": "Nhịp bước cùng công nghệ",
+  "sloganEn": "Keeping pace with technology",
+  "seoTitle": "Phần mềm BIM CubiCost",
+  "seoTitleEn": "Cubicost BIM 5D Software | CIC",
+  "seoDescription": "Phần mềm BIM 5D CubiCost",
+  "seoDescriptionEn": "buildingSMART IFC-certified BIM 5D quantity takeoff suite (TASC, TRBC, TME, TBQ) with Vietnamese interface and standards.",
+  "contact": {
+    "hotline": "088 691 6666",
+    "hotlineHref": "tel:+84886916666",
+    "hotlineSouth": "088 645 2020",
+    "hotlineSouthHref": "tel:+84886452020",
+    "consultantName": "Mr. Lương Thành Hưng",
+    "email": "cic.dcs@cic.com.vn",
+    "address": "VG Building, 235 Nguyễn Trãi, Khương Đình, Hà Nội",
+    "addressEn": "VG Building, 235 Nguyen Trai, Khuong Dinh Ward, Hanoi City",
+    "hcmBranch": {
+      "name": "Chi nhánh Thành phố Hồ Chí Minh",
+      "nameEn": "Ho Chi Minh City Branch",
+      "address": "36 Nguyễn Huy Lượng, P. Bình Thạnh, TP. Hồ Chí Minh",
+      "addressEn": "36 Nguyen Huy Luong, Binh Thanh Ward, Ho Chi Minh City",
+      "telephone": "+84 28 6289 9022",
+      "email": "cichcm@cic.com.vn"
+    }
+  },
+  "leadNotificationEmail": null,
+  "updatedAt": "2026-12-24T00:00:00.000Z"
+}

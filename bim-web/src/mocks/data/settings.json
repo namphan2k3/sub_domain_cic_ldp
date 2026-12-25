@@ -1,0 +1,34 @@
+{
+  "id": "default",
+  "siteName": "CIC BIM Consulting",
+  "productName": "Dịch vụ Tư vấn BIM CIC",
+  "productNameEn": "CIC BIM Consulting Services",
+  "companyName": "Công ty Cổ phần Công nghệ và Tư vấn CIC",
+  "companyNameEn": "CIC Technology and Consultancy JSC",
+  "slogan": "Nhịp bước cùng công nghệ",
+  "sloganEn": "Keeping pace with technology",
+  "seoTitle": "Tư vấn BIM - CIC",
+  "seoTitleEn": "BIM Consulting - CIC",
+  "seoDescription": "Dịch vụ tư vấn BIM 5D phục vụ đấu thầu, bóc tách khối lượng của Công ty CP Công nghệ và Tư vấn CIC",
+  "seoDescriptionEn": "BIM 5D consulting services for bidding, quantity takeoff, 3D modeling, and 4D scheduling by CIC Technology and Consultancy JSC",
+  "contact": {
+    "hotline": "088 691 6666",
+    "hotlineHref": "tel:+84886916666",
+    "hotlineSouth": "088 645 2020",
+    "hotlineSouthHref": "tel:+84886452020",
+    "consultantName": "Mr. Lương Thành Hưng",
+    "email": "cic.dcs@cic.com.vn",
+    "address": "VG Building, 235 Nguyễn Trãi, Khương Đình, Hà Nội",
+    "addressEn": "VG Building, 235 Nguyen Trai, Khuong Dinh Ward, Hanoi City",
+    "hcmBranch": {
+      "name": "Chi nhánh Thành phố Hồ Chí Minh",
+      "nameEn": "Ho Chi Minh City Branch",
+      "address": "36 Nguyễn Huy Lượng, P. Bình Thạnh, TP. Hồ Chí Minh",
+      "addressEn": "36 Nguyen Huy Luong, Binh Thanh Ward, Ho Chi Minh City",
+      "telephone": "+84 28 6289 9022",
+      "email": "cichcm@cic.com.vn"
+    }
+  },
+  "leadNotificationEmail": null,
+  "updatedAt": "2026-12-24T00:00:00.000Z"
+}

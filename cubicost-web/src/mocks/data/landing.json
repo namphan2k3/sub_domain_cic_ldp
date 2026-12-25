@@ -1,0 +1,518 @@
+{
+  "vi": {
+    "nav": {
+      "items": [
+        {
+          "id": "cubicost",
+          "label": "CubiCost",
+          "href": "#gioi-thieu"
+        },
+        {
+          "id": "training",
+          "label": "Đào tạo",
+          "href": "#dao-tao"
+        },
+        {
+          "id": "clients",
+          "label": "Khách hàng",
+          "href": "#khach-hang"
+        },
+        {
+          "id": "contact",
+          "label": "Liên hệ",
+          "href": "#lien-he"
+        }
+      ],
+      "cta": "NHẬN TƯ VẤN"
+    },
+    "hero": {
+      "eyebrow": "PHẦN MỀM BIM",
+      "title": "CUBICOST",
+      "description": "**Cubicost** là bộ phần mềm bóc tách khối lượng trên nền tảng BIM, đã đạt được chứng chỉ chuẩn đầu ra, đầu vào IFC của Building Smart. Bộ phần mềm BIM Cubicost bao gồm bốn phần mềm riêng biệt trên nền tảng BIM (TASC, TRBC, TME, TBQ), tập trung vào các nhu cầu khác nhau của công việc bóc tách và xử lý khối lượng. Tất cả bốn phần mềm này đem lại hầu như tất cả các yêu cầu chung của công việc dự toán chi phí xây dựng. Phần mềm **Cubicost** đã được tin dùng ở rất nhiều nước tại Đông Nam Á như Singapore, Malaysia, Phillipine, Thái Lan và Việt Nam.",
+      "vietnameseBadge": "Cubicost hiện đã có phiên bản hỗ trợ Tiếng Việt!",
+      "cta": "NHẬN TƯ VẤN",
+      "modules": [
+        {
+          "id": "tasc",
+          "code": "TASC",
+          "title": "Bóc tách khối lượng bê tông, ván khuôn, hoàn thiện",
+          "image": "/images/mod-tasc.png"
+        },
+        {
+          "id": "tbq",
+          "code": "TBQ",
+          "title": "Phục vụ đấu thầu và đánh giá thầu",
+          "image": "/images/mod-trbc.png"
+        },
+        {
+          "id": "tme",
+          "code": "TME",
+          "title": "Bóc tách cơ điện, điều hoà",
+          "image": "/images/mod-tme.png"
+        },
+        {
+          "id": "trbc",
+          "code": "TRBC",
+          "title": "Bóc tách khối lượng cốt thép",
+          "image": "/images/mod-tbq.png"
+        }
+      ]
+    },
+    "advantages": {
+      "title": "ƯU ĐIỂM CỦA CUBICOST",
+      "blocks": [
+        {
+          "id": "adv-input",
+          "title": "Đầu vào dữ liệu linh hoạt",
+          "paragraphs": [
+            "**Cubicost** có thể nhận dữ liệu đầu vào từ file Revit, IFC, CAD, Vector PDF và thậm chí là bản Scan PDF giúp cho việc xây dựng mô hình linh hoạt và nhanh chóng hơn. Giúp cho những dự án chưa phải trên nền tảng BIM cũng có thể tích hợp được."
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/formats-input.png",
+          "imageAlt": "Đầu vào dữ liệu linh hoạt Revit, IFC, CAD, PDF"
+        },
+        {
+          "id": "adv-smart-recog",
+          "title": "Tính năng nhận diện thông minh",
+          "paragraphs": [
+            "Việc dựng mô hình sẽ nhanh chóng và đơn giản hơn rất nhiều với 3 bước nhận diện thông minh của **CubiCost** giúp nhận diện chính xác đến hơn 90% các cấu kiện chính của công trình như cột, dầm, sàn, ..."
+          ],
+          "mediaType": "youtube",
+          "videoId": "XBtTcHyTB7k",
+          "image": "/images/yt-smart-recog.jpg",
+          "imageAlt": "Tính năng nhận diện thông minh trên Cubicost"
+        }
+      ]
+    },
+    "smartFeatures": {
+      "blocks": [
+        {
+          "id": "feat-finish",
+          "title": "Hoàn thiện thông minh",
+          "paragraphs": [
+            "Việc bóc tách hoàn thiện chưa bao giờ dễ đến vậy, **CubiCost** cho phép thiết lập hoàn thiện theo từng không gian như phòng ngủ, phòng khách, hành lang, phòng họp và từ đó người dùng chỉ cần thiết lập lựa chọn hoàn thiện theo không gian phòng.",
+            "Ngoài ra phần mềm cũng giải quyết được những bài toán phức tạp trong hoàn thiện như: Trát dầm, hoàn thiện vệ sinh, nhiều lớp hoàn thiện với cao độ khác nhau."
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/smart-finish.gif",
+          "imageAlt": "Hoàn thiện thông minh trên Cubicost"
+        },
+        {
+          "id": "feat-3d-explain",
+          "title": "Diễn giải 3D trên mô hình BIM",
+          "paragraphs": [
+            "Việc diễn giải khối lượng đã trở nên đơn giản hơn rất nhiều khi **CubiCost** hỗ trợ việc diễn giải trên mô hình BIM với những diễn giải rất chi tiết từ công thức tính toán tới trình tự tính toán."
+          ],
+          "mediaType": "youtube",
+          "videoId": "qJ2ddbvUnVk",
+          "image": "/images/yt-3d-explain.jpg",
+          "imageAlt": "Diễn giải 3D trên mô hình BIM"
+        }
+      ]
+    },
+    "verificationAndMore": {
+      "blocks": [
+        {
+          "id": "feat-check",
+          "title": "Kiểm tra trên mô hình BIM",
+          "paragraphs": [
+            "Không chỉ phục vụ việc diễn giải, từ các bảng báo cáo số liệu **CubiCost** cũng cho chúng ta công cụ kiểm tra ngược trên mô hình nếu phát hiện có khối lượng đáng nghi ngờ nào. Giúp cho việc kiểm soát khối lượng đơn giản và hiệu quả hơn rất nhiều."
+          ],
+          "mediaType": "youtube",
+          "videoId": "FZ9OSKfW3TY",
+          "image": "/images/yt-bim-check.jpg",
+          "imageAlt": "Kiểm tra ngược khối lượng trên mô hình BIM"
+        },
+        {
+          "id": "feat-report",
+          "title": "Xuất báo cáo tự động",
+          "paragraphs": [
+            "Cũng giống như các phần mềm trên nền tảng BIM, công việc chủ yếu là ở khâu mô hình, và sau khi mô hình xong thì chỉ cần 1 click chuột là phần mềm sẽ tự động tính toán trong thời gian rất ngắn là chúng ta đã có những báo cáo tự động có kèm theo diễn giải rất chi tiết. Báo cáo này còn có thể tuỳ chỉnh theo nhu cầu như báo cáo theo cấu kiện, theo zone, theo nhà thầu, theo ngày tháng, ..."
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/report-preview.jpg",
+          "imageAlt": "Xuất báo cáo khối lượng tự động"
+        }
+      ],
+      "moreTitle": "VÀ CÒN HƠN THẾ NỮA ...",
+      "moreCards": [
+        {
+          "id": "teamwork",
+          "title": "Hỗ trợ làm việc nhóm",
+          "description": "Hỗ trợ tính năng làm việc nhóm đối với những dự án lớn, **CubiCost** hỗ trợ chia sẻ mô hình và làm việc nhóm giúp tăng hiệu quả cùng năng suất lao động cũng như tiết kiệm thời gian thực hiện.",
+          "image": "/images/teamwork.png"
+        },
+        {
+          "id": "vn-std",
+          "title": "Hỗ trợ tiêu chuẩn Việt Nam",
+          "description": "Việc tính toán ván cột, dầm sàn khá mất thời gian và không chính xác hoặc những phần tính toán khối lượng cột giao với dầm thì ưu tiên tính khối lượng nào trước. **CubiCost** hoàn toàn cho chúng ta công cụ để tuỳ chỉnh và thiết lập quy tắc tính toán. Và một điều rất tuyệt vời nữa là phần mềm hoàn toàn tích hợp quy chuẩn Việt Nam trong đo bóc khối lượng.",
+          "image": "/images/vn-standard.png"
+        }
+      ]
+    },
+    "training": {
+      "title": "DỊCH VỤ ĐÀO TẠO BIM 5D",
+      "intro": "Khi khách hàng trang bị **phần mềm Cubicost**, CIC sẽ triển khai **Dịch vụ đào tạo phần mềm bóc tách khối lượng trên nền tảng BIM 5D bằng phần mềm Cubicost** giúp doanh nghiệp khai thác tối đa nền tảng BIM:",
+      "bullets": [
+        "Đội ngũ chuyên gia đào tạo chuyên sâu, giàu kinh nghiệm về nền tảng BIM nói chung và **phần mềm Cubicost** nói riêng",
+        "Song hành đào tạo cùng triển khai trên dự án thực tế, đem lại khả năng ứng dụng cao nhất",
+        "So sánh, đối chiếu với khối lượng bóc tay",
+        "Hỗ trợ liên tục sau đào tạo"
+      ],
+      "contactPrompt": "Để được tư vấn, vui lòng liên hệ:",
+      "cta": "Đăng ký tư vấn đào tạo"
+    },
+    "clients": {
+      "title": "KHÁCH HÀNG CỦA CHÚNG TÔI",
+      "items": [
+        {
+          "id": "c1",
+          "name": "Khách hàng Cubicost 1",
+          "image": "/images/client-1.png"
+        },
+        {
+          "id": "c2",
+          "name": "Khách hàng Cubicost 2",
+          "image": "/images/client-2.png"
+        },
+        {
+          "id": "c3",
+          "name": "Khách hàng Cubicost 3",
+          "image": "/images/client-3.png"
+        },
+        {
+          "id": "c4",
+          "name": "Khách hàng Cubicost 4",
+          "image": "/images/client-4.jpg"
+        },
+        {
+          "id": "c5",
+          "name": "Khách hàng Cubicost 5",
+          "image": "/images/client-5.png"
+        },
+        {
+          "id": "c6",
+          "name": "Khách hàng Cubicost 6",
+          "image": "/images/client-6.jpg"
+        },
+        {
+          "id": "c7",
+          "name": "Khách hàng Cubicost 7",
+          "image": "/images/client-7.png"
+        },
+        {
+          "id": "c8",
+          "name": "Khách hàng Cubicost 8",
+          "image": "/images/client-8.png"
+        },
+        {
+          "id": "c9",
+          "name": "Khách hàng Cubicost 9",
+          "image": "/images/client-9.png"
+        },
+        {
+          "id": "c10",
+          "name": "Khách hàng Cubicost 10",
+          "image": "/images/client-10.png"
+        },
+        {
+          "id": "c11",
+          "name": "Khách hàng Cubicost 11",
+          "image": "/images/client-11.png"
+        },
+        {
+          "id": "c12",
+          "name": "Khách hàng Cubicost 12",
+          "image": "/images/client-12.png"
+        },
+        {
+          "id": "c13",
+          "name": "Khách hàng Cubicost 13",
+          "image": "/images/client-13.png"
+        },
+        {
+          "id": "c14",
+          "name": "Khách hàng Cubicost 14",
+          "image": "/images/client-14.png"
+        },
+        {
+          "id": "c15",
+          "name": "Khách hàng Cubicost 15",
+          "image": "/images/client-15.png"
+        }
+      ]
+    },
+    "contact": {
+      "title": "LIÊN HỆ",
+      "formIntro": "Vui lòng để lại thông tin, chúng tôi sẽ gửi bản dùng thử qua email của bạn:",
+      "submitLabel": "ĐĂNG KÝ",
+      "quoteLabel": "Nhận tư vấn & báo giá"
+    },
+    "modal": {
+      "title": "Điền thông tin nhận tư vấn\n& bản dùng thử",
+      "subtitle": "Vui lòng điền đúng thông tin, chúng tôi sẽ liên hệ tư vấn và gửi bản dùng thử qua email của bạn.",
+      "submitLabel": "Gửi"
+    }
+  },
+  "en": {
+    "nav": {
+      "items": [
+        {
+          "id": "cubicost",
+          "label": "CubiCost",
+          "href": "#gioi-thieu"
+        },
+        {
+          "id": "training",
+          "label": "Training",
+          "href": "#dao-tao"
+        },
+        {
+          "id": "clients",
+          "label": "Clients",
+          "href": "#khach-hang"
+        },
+        {
+          "id": "contact",
+          "label": "Contact",
+          "href": "#lien-he"
+        }
+      ],
+      "cta": "GET CONSULTATION"
+    },
+    "hero": {
+      "eyebrow": "BIM SOFTWARE SUITE",
+      "title": "CUBICOST",
+      "description": "Cubicost is a buildingSMART IFC-certified BIM 5D quantity takeoff suite trusted across Southeast Asia. Four specialized modules (TASC, TRBC, TME, TBQ) cover structural, rebar, MEP, and tendering workflows end-to-end.",
+      "vietnameseBadge": "Now available with full Vietnamese interface!",
+      "cta": "GET CONSULTATION",
+      "modules": [
+        {
+          "id": "tasc",
+          "code": "TASC",
+          "title": "Concrete, formwork & architectural finishes takeoff",
+          "image": "/images/mod-tasc.png"
+        },
+        {
+          "id": "tbq",
+          "code": "TBQ",
+          "title": "Tendering, BOQ & bid evaluation",
+          "image": "/images/mod-trbc.png"
+        },
+        {
+          "id": "tme",
+          "code": "TME",
+          "title": "MEP & HVAC quantity takeoff",
+          "image": "/images/mod-tme.png"
+        },
+        {
+          "id": "trbc",
+          "code": "TRBC",
+          "title": "Rebar & reinforcement quantity takeoff",
+          "image": "/images/mod-tbq.png"
+        }
+      ]
+    },
+    "advantages": {
+      "title": "CUBICOST ADVANTAGES",
+      "blocks": [
+        {
+          "id": "adv-input",
+          "title": "Flexible Data Input",
+          "paragraphs": [
+            "Import Revit, IFC, CAD, vector PDF, and even scanned PDFs — enabling rapid BIM-based takeoff even for projects that started outside BIM."
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/formats-input.png",
+          "imageAlt": "Flexible input formats for Cubicost"
+        },
+        {
+          "id": "adv-smart-recog",
+          "title": "Smart Element Recognition",
+          "paragraphs": [
+            "Model faster with CubiCost's 3-step intelligent recognition engine, identifying over 90% of major structural components such as columns, beams, and slabs accurately."
+          ],
+          "mediaType": "youtube",
+          "videoId": "XBtTcHyTB7k",
+          "image": "/images/yt-smart-recog.jpg",
+          "imageAlt": "Cubicost smart element recognition"
+        }
+      ]
+    },
+    "smartFeatures": {
+      "blocks": [
+        {
+          "id": "feat-finish",
+          "title": "Smart Room Finishes",
+          "paragraphs": [
+            "Assign finish packages by room type (bedroom, living area, corridor, meeting room) and apply them rapidly across entire floors.",
+            "Handles complex cases such as beam plastering, wet-area finishes, and multi-layer elevation rules effortlessly."
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/smart-finish.gif",
+          "imageAlt": "Cubicost smart room finishes"
+        },
+        {
+          "id": "feat-3d-explain",
+          "title": "3D Calculation Breakdown on BIM",
+          "paragraphs": [
+            "Inspect every quantity transparently with step-by-step formulas and deduction logic displayed directly on the 3D BIM model."
+          ],
+          "mediaType": "youtube",
+          "videoId": "qJ2ddbvUnVk",
+          "image": "/images/yt-3d-explain.jpg",
+          "imageAlt": "3D quantity calculation breakdown"
+        }
+      ]
+    },
+    "verificationAndMore": {
+      "blocks": [
+        {
+          "id": "feat-check",
+          "title": "Reverse Verification on Model",
+          "paragraphs": [
+            "Jump directly from summary reports back to the exact 3D elements to verify suspicious quantities quickly and confidently."
+          ],
+          "mediaType": "youtube",
+          "videoId": "FZ9OSKfW3TY",
+          "image": "/images/yt-bim-check.jpg",
+          "imageAlt": "Reverse quantity check on BIM model"
+        },
+        {
+          "id": "feat-report",
+          "title": "Automated Detailed Reports",
+          "paragraphs": [
+            "Generate detailed, formula-backed quantity reports in one click — customizable by element, zone, contractor, or timeline."
+          ],
+          "mediaType": "image",
+          "videoId": null,
+          "image": "/images/report-preview.jpg",
+          "imageAlt": "Automated Cubicost reporting"
+        }
+      ],
+      "moreTitle": "AND EVEN MORE ...",
+      "moreCards": [
+        {
+          "id": "teamwork",
+          "title": "Multi-User Collaboration",
+          "description": "Share models and collaborate across teams on large-scale projects to multiply productivity and shorten deadlines.",
+          "image": "/images/teamwork.png"
+        },
+        {
+          "id": "vn-std",
+          "title": "Vietnamese Standards Ready",
+          "description": "Customize deduction priority rules and apply built-in Vietnamese measurement standards right out of the box.",
+          "image": "/images/vn-standard.png"
+        }
+      ]
+    },
+    "training": {
+      "title": "BIM 5D TRAINING SERVICES",
+      "intro": "Alongside Cubicost licensing, CIC delivers hands-on BIM 5D takeoff training to maximize ROI for your engineering team:",
+      "bullets": [
+        "Experienced BIM and Cubicost certified trainers",
+        "Practical training aligned with your live projects",
+        "Cross-checking against traditional manual takeoffs",
+        "Continuous post-training technical support"
+      ],
+      "contactPrompt": "For consultation, please contact:",
+      "cta": "Request training consultation"
+    },
+    "clients": {
+      "title": "OUR CLIENTS",
+      "items": [
+        {
+          "id": "c1",
+          "name": "Cubicost Client 1",
+          "image": "/images/client-1.png"
+        },
+        {
+          "id": "c2",
+          "name": "Cubicost Client 2",
+          "image": "/images/client-2.png"
+        },
+        {
+          "id": "c3",
+          "name": "Cubicost Client 3",
+          "image": "/images/client-3.png"
+        },
+        {
+          "id": "c4",
+          "name": "Cubicost Client 4",
+          "image": "/images/client-4.jpg"
+        },
+        {
+          "id": "c5",
+          "name": "Cubicost Client 5",
+          "image": "/images/client-5.png"
+        },
+        {
+          "id": "c6",
+          "name": "Cubicost Client 6",
+          "image": "/images/client-6.jpg"
+        },
+        {
+          "id": "c7",
+          "name": "Cubicost Client 7",
+          "image": "/images/client-7.png"
+        },
+        {
+          "id": "c8",
+          "name": "Cubicost Client 8",
+          "image": "/images/client-8.png"
+        },
+        {
+          "id": "c9",
+          "name": "Cubicost Client 9",
+          "image": "/images/client-9.png"
+        },
+        {
+          "id": "c10",
+          "name": "Cubicost Client 10",
+          "image": "/images/client-10.png"
+        },
+        {
+          "id": "c11",
+          "name": "Cubicost Client 11",
+          "image": "/images/client-11.png"
+        },
+        {
+          "id": "c12",
+          "name": "Cubicost Client 12",
+          "image": "/images/client-12.png"
+        },
+        {
+          "id": "c13",
+          "name": "Cubicost Client 13",
+          "image": "/images/client-13.png"
+        },
+        {
+          "id": "c14",
+          "name": "Cubicost Client 14",
+          "image": "/images/client-14.png"
+        },
+        {
+          "id": "c15",
+          "name": "Cubicost Client 15",
+          "image": "/images/client-15.png"
+        }
+      ]
+    },
+    "contact": {
+      "title": "CONTACT US",
+      "formIntro": "Leave your details below and we will email your trial package:",
+      "submitLabel": "REGISTER",
+      "quoteLabel": "Request consultation & quote"
+    },
+    "modal": {
+      "title": "Request Consultation & Free Trial",
+      "subtitle": "Fill in your contact details and our team will respond with consultation and trial instructions.",
+      "submitLabel": "Submit request"
+    }
+  }
+}
