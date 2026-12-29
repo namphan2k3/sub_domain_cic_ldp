@@ -14,7 +14,7 @@ export function FloatingHotline({ hotline, hotlineHref, label }: FloatingHotline
     <a
       href={hotlineHref}
       aria-label={`${label}: ${hotline}`}
-      className="allplan-hotline fx-btn fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full px-4 py-3 text-body-sub font-bold"
+      className="allplan-hotline fx-btn fixed bottom-5 left-5 z-40 inline-flex items-center gap-2 rounded-full px-4 py-3 text-body-sub font-bold sm:bottom-6 sm:left-6"
     >
       <PhoneCall className="h-5 w-5 shrink-0 text-emerald-600" />
       <span className="hidden sm:inline">{hotline}</span>

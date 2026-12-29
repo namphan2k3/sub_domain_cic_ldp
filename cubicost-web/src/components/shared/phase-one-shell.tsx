@@ -193,21 +193,6 @@ export function PhaseOneShell({ locale, meta }: PhaseOneShellProps) {
           </p>
           <p className="font-bold text-brand-navy">{siteConfig.shortName}</p>
         </div>
-
-        <div data-reveal="band" className="cic-band" aria-hidden="true">
-          <span className="cic-band-line cic-band-line--low" />
-          <svg className="cic-band-kink" viewBox="0 0 100 100" preserveAspectRatio="none">
-            <line x1="0" y1="100" x2="100" y2="0" vectorEffect="non-scaling-stroke" />
-          </svg>
-          <span className="cic-band-line cic-band-line--high" />
-          <span className="cic-band-bar" />
-          <span className="cic-band-block">
-            <span className="cic-band-block-inner">
-              <span className="cic-band-site">www.cic.com.vn</span>
-              <span className="cic-band-slogan">{siteConfig.sloganEn}</span>
-            </span>
-          </span>
-        </div>
       </footer>
     </div>
   );

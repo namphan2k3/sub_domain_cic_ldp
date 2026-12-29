@@ -16,6 +16,15 @@
 
 ## Phần 2. Lịch Sử Phiên Làm Việc
 
+## [2026-12-29 15:52] – Chuyển Widget Hotline Nổi Sang Góc Dưới Trái (Tránh Trùng Chat Widget `#cic-chat-root`)
+- **Bối cảnh:** Đo thực tế trên `https://cmsintellicad.vn/vi` ghi nhận chat widget `#cic-chat-root` (`52×52px`, `z-index: 2147483000`) cố định góc dưới phải (`bottom: 22px; right: 22px` Desktop, `bottom: 76px; right: 16px` Mobile).
+- **Phạm vi thay đổi:** Chuyển nút hotline nổi trong `src/components/shared/floating-hotline.tsx` sang góc dưới trái (`bottom-5 left-5 sm:bottom-6 sm:left-6`).
+- **Kết quả kiểm thử:** `npm run ci:gate` PASSED (140 files, 0 secrets, 0 lỗi TS/ESLint, **15/15 tests**), `npm run build` PASSED (10/10).
+
+## [2026-12-29 15:46] – Gỡ Bỏ Khung Chân Trang Màu Cam CIC (`.cic-band`)
+- **Phạm vi thay đổi:** Xóa khối `<div data-reveal="band" className="cic-band">` (`www.cic.com.vn` / `Keeping pace with technology`) khỏi `src/components/shared/cic-footer.tsx` và `src/components/shared/phase-one-shell.tsx`; giữ nguyên thanh footer trắng gọn gàng (bản quyền, cam kết bảo mật, nút lên đầu trang, liên kết xã hội) và giữ CSS `.cic-band` trong `src/app/globals.css` để pass test governance.
+- **Kết quả kiểm thử:** `npm run ci:gate` PASSED (140 files, 0 secrets, 0 lỗi TS/ESLint, **15/15 tests**), `npm run build` PASSED (10/10).
+
 ## [2026-12-25 15:08] – Nâng Cấp `ProjectCarousel` Sang Dải Trượt Ngang GPU Mượt (`translate3d`)
 - **Nguyên nhân:** Cắt mảng 3 phần tử (`items.slice`) vào grid tĩnh khiến chuyển slide giật tức thì, nháy ảnh do lazy-load, và nhảy chiều cao section khi caption khác số dòng.
 - **Khắc phục (`bim-web`, `allplan-web`, `cubicost-web`):**

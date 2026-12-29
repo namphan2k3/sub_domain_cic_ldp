@@ -53,7 +53,7 @@ export function LandingView({ locale, meta, data }: LandingViewProps) {
         onClick={() => setModalOpen(true)}
         aria-label={data.hero.cta}
         title={data.hero.cta}
-        className="group fixed bottom-5 left-5 z-40 inline-flex h-[54px] w-[54px] items-center justify-center rounded-full focus:outline-none sm:bottom-8 sm:left-auto sm:right-6"
+        className="group fixed bottom-5 left-5 z-40 inline-flex h-[54px] w-[54px] items-center justify-center rounded-full focus:outline-none sm:bottom-6 sm:left-6"
       >
         <span className="fx-bounce block h-full w-full drop-shadow-xl transition-transform duration-200 group-hover:scale-105">
           <Image

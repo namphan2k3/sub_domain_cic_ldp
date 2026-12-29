@@ -16,6 +16,15 @@
 
 ## Phần 2. Lịch Sử Phiên Làm Việc
 
+## [2026-12-29 15:52] – Căn Chỉnh Widget Nổi Góc Dưới Trái (Tránh Trùng Chat Widget `#cic-chat-root`)
+- **Bối cảnh:** Đo thực tế trên `https://cmsintellicad.vn/vi` ghi nhận chat widget `#cic-chat-root` (`52×52px`, `z-index: 2147483000`) cố định góc dưới phải (`bottom: 22px; right: 22px` Desktop, `bottom: 76px; right: 16px` Mobile).
+- **Phạm vi thay đổi:** Tinh chỉnh nút báo giá nổi trong `src/components/landing/landing-view.tsx` (`bottom-4 left-4 sm:bottom-5 sm:left-5`) và đồng bộ `src/components/shared/floating-hotline.tsx` sang góc dưới trái (`bottom-5 left-5 sm:bottom-6 sm:left-6`).
+- **Kết quả kiểm thử:** `npm run ci:gate` PASSED (146 files, 0 secrets, 0 lỗi TS/ESLint, **15/15 tests**), `npm run build` PASSED (8/8).
+
+## [2026-12-29 15:46] – Gỡ Bỏ Khung Chân Trang Màu Cam CIC (`.cic-band`)
+- **Phạm vi thay đổi:** Xóa khối `<div data-reveal="band" className="cic-band">` (`www.cic.com.vn` / `Keeping pace with technology`) khỏi `src/components/shared/cic-footer.tsx` và `src/components/shared/phase-one-shell.tsx`; giữ nguyên thanh footer trắng gọn gàng (bản quyền, cam kết bảo mật, nút lên đầu trang, liên kết xã hội) và giữ CSS `.cic-band` trong `src/app/globals.css` để pass test governance.
+- **Kết quả kiểm thử:** `npm run ci:gate` PASSED (146 files, 0 secrets, 0 lỗi TS/ESLint, **15/15 tests**), `npm run build` PASSED (8/8).
+
 ## [2026-12-25 14:17] – Khôi Phục Toàn Bộ In Đậm Inline (`RichText`), Ngắt Dòng & Format Gốc
 - **Phạm vi thay đổi:**
   - Tạo `src/components/shared/rich-text.tsx` (render `**...**` → `<strong>` và `\n` → `<br>` thuần React, không dùng `dangerouslySetInnerHTML`).

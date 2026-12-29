@@ -16,6 +16,15 @@
 
 ## Phần 2. Lịch Sử Phiên Làm Việc
 
+## [2026-12-29 15:52] – Chuyển Widget Nổi Sang Góc Dưới Trái (Tránh Trùng Chat Widget `#cic-chat-root`)
+- **Bối cảnh:** Đo thực tế trên `https://cmsintellicad.vn/vi` ghi nhận chat widget `#cic-chat-root` (`52×52px`, `z-index: 2147483000`) cố định góc dưới phải (`bottom: 22px; right: 22px` Desktop, `bottom: 76px; right: 16px` Mobile).
+- **Phạm vi thay đổi:** Chuyển nút icon tải xuống nổi trong `src/components/landing/landing-view.tsx` và `src/components/shared/floating-hotline.tsx` sang góc dưới trái (`bottom-5 left-5 sm:bottom-6 sm:left-6`).
+- **Kết quả kiểm thử:** `npm run ci:gate` PASSED (132 files, 0 secrets, 0 lỗi TS/ESLint, **15/15 tests**), `npm run build` PASSED (8/8).
+
+## [2026-12-29 15:46] – Gỡ Bỏ Khung Chân Trang Màu Cam CIC (`.cic-band`)
+- **Phạm vi thay đổi:** Xóa khối `<div data-reveal="band" className="cic-band">` (`www.cic.com.vn` / `Keeping pace with technology`) khỏi `src/components/shared/cic-footer.tsx` và `src/components/shared/phase-one-shell.tsx`; giữ nguyên thanh footer trắng gọn gàng (bản quyền, cam kết bảo mật, nút lên đầu trang, liên kết xã hội) và giữ CSS `.cic-band` trong `src/app/globals.css` để pass test governance.
+- **Kết quả kiểm thử:** `npm run ci:gate` PASSED (132 files, 0 secrets, 0 lỗi TS/ESLint, **15/15 tests**), `npm run build` PASSED (8/8).
+
 ## [2026-12-25 15:08] – Nâng Cấp `ProjectCarousel` Sang Dải Trượt Ngang GPU Mượt (`translate3d`)
 - **Phạm vi thay đổi:** Chuyển `src/components/shared/project-carousel.tsx` từ `items.slice` tĩnh sang flex track trượt ngang GPU `translate3d` (`duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]`, `loading="eager"`, `perView` 3/2/1 SSR-safe), giữ rãnh trắng `px-12 sm:px-14` và mũi tên đứng yên.
 - **Kết quả kiểm thử:** `npm run ci:gate` PASSED (134 files, 0 secrets, 0 lỗi TS/ESLint, **15/15 tests**), `npm run build` PASSED (8/8), Chrome DevTools MCP: `brokenBefore=0`, `heightDelta=0`, `arrowTopDelta=0`, `prevGap=nextGap=16px` (Desktop) / `8px` (Mobile), `overflowX=false`, **0 lỗi console**.

@@ -38,7 +38,7 @@ export function LandingView({ locale, meta, data }: { locale: Locale; meta: Phas
         type="button"
         onClick={() => setModalOpen(true)}
         aria-label={data.hero.cta}
-        className="group fixed bottom-4 left-4 z-40 w-32 sm:w-44 focus:outline-none"
+        className="group fixed bottom-4 left-4 z-40 w-32 sm:bottom-5 sm:left-5 sm:w-44 focus:outline-none"
       >
         <span className="fx-swing block w-full">
           <Image
